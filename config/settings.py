@@ -1,0 +1,2 @@
+CONFIDENCE_THRESHOLD = 0.85
+MODEL_PATH = "model/model.pkl"
